@@ -336,10 +336,10 @@ Now, we activate the environment and install all of our dependencies:
 source $UV_ENVS/hf-transformers-env/bin/activate
 uv pip install torch torchvision --index-url https://download.pytorch.org/whl/cu129
 uv pip install huggingface_hub[torch] protobuf tiktoken bitsandbytes
-uv pip install transformers datasets evaluate accelerate timm "kernels<0.13"
+uv pip install transformers==5.24.1 datasets evaluate accelerate timm kernels==0.18.2
 ```
 ```{note}
-Here we specifically grab the newest stable PyTorch version that is compatible with CUDA 12.9. This will ensure that PyTorch can run on all NVIDIA GPU models currently on CURC resources. 
+Here we specifically grab the newest stable PyTorch version that is compatible with CUDA 12.9. This will ensure that PyTorch can run on all NVIDIA GPU models currently on CURC resources. Additionally, we select a specific version of Transformers and a compatible Kernels library. 
 ```
 At this point, all libraries needed to run our LLM examples have been installed. However, it is very important to set the following environment variables and make sure that the associated directories exist (this will ensure that your home directory does not fill up):
 ```
