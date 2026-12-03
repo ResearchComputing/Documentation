@@ -56,15 +56,15 @@ To run a 16-core job for 24 hours on a single Alpine AMD GPU node, using all thr
 ````{tab-item} Example 4
 :sync: slurm-dir-exs-4
 
-To run a 42-core job for 2 hours on a single Alpine NVIDIA GPU node, using 2 40 GB GPUs:
+To run a 8-core job for 1 hours on a single Alpine NVIDIA GPU node, using 1 24 GB GPUs:
 
 ```bash
-#SBATCH --partition=aa100
+#SBATCH --partition=artxpro6000
 #SBATCH --qos=gpu-normal
 #SBATCH --nodes=1
-#SBATCH --ntasks=42
-#SBATCH --time=02:00:00
-#SBATCH --gres=gpu:a100-40gb:2
+#SBATCH --ntasks=8
+#SBATCH --time=01:00:00
+#SBATCH --gres=gpu:rtx_pro_6000_1g.24gb:1
 ```
 
 ````

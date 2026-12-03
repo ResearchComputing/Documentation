@@ -77,15 +77,15 @@ sprio -S '-Y'
 ```
 The `-S` flag tells the command to sort the output by priority in descending order, `-Y`. The output includes the following columns, in order: _jobid, partition, priority_, as well as the five factors that are added together to determine _priority_: _site, age, fairshare, jobsize, and qos_. _Fairshare_ is generally the dominant factor, which quantifies your system usage over the past 28 days relative to your expected usage in a given allocation (account). You can learn more about Fairshare in our [Alpine Allocations page](../clusters/alpine/allocations.md). 
 
-The output from the above command will show results across _all_ partitions. You will likely be most interested in the relative priority of your job compared to all other pending jobs in a specific partition. This can be done as follows, (e.g., for the `aa100` partition):
+The output from the above command will show results across _all_ partitions. You will likely be most interested in the relative priority of your job compared to all other pending jobs in a specific partition. This can be done as follows, (e.g., for the `ah200` partition):
 
 ```bash
-sprio -S '-Y' -p aa100
+sprio -S '-Y' -p ah200
 ```
 You can either scroll through the output to find your job, or you can find its numeric position in the partition queue as follows:
 
 ```bash
-sprio -S '-Y' -p aa100 | grep -n 12345678
+sprio -S '-Y' -p ah200 | grep -n 12345678
 ```
 The modifier pipes the output of `sprio` into the linux pattern-matching command `grep`, and shows the line number (`-n`) of the jobid you specify (`12345678`).  The line number is the job's position in the partition queue.
 
