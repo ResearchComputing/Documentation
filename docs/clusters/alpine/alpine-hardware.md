@@ -236,6 +236,16 @@ $ sinfo --Format Partition,Gres |grep gpu
 
 ````
 
+````{tab-item} One 71 GB H200 GPU
+:sync: ex-gpu-conf-req-1-h200
+
+**Request a single H200 GPU with 71 GB of VRAM.**
+
+```bash
+--gres=gpu:h200_3g.71gb
+```
+````
+
 `````
 
 ### Node Features

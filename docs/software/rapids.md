@@ -15,7 +15,7 @@ This environment contains only the basic packages required to run CUDA-X and Pyt
 1. Start an interactive session on an NVIDIA GPU compute node, or create a batch script.
 
 ```
-sinteractive --partition=aa100 --qos=gpu-testing --ntasks=10 --gres=gpu:a100_3g.20gb:1 --nodes=1 --time=01:00:00 
+sinteractive --partition=artxpro6000 --qos=gpu-normal --ntasks=8 --gres=gpu:rtx_pro_6000_1g.24gb --nodes=1 --time=01:00:00 
 ```
 
 2. Load the miniforge module:
@@ -40,7 +40,7 @@ The example below is for installing CUDA-X version 26.08.  Information on instal
 1. Start an interactive session on a GPU node:
 
 ```
-sinteractive --partition=aa100 --qos=gpu-testing --ntasks=10 --gres=gpu:a100_3g.20gb:1 --nodes=1 --time=01:00:00 
+sinteractive --partition=artxpro6000 --qos=gpu-normal --ntasks=8 --gres=gpu:rtx_pro_6000_1g.24gb --nodes=1 --time=01:00:00 
 ```
 
 3. Load the miniforge module to use Mamba:
