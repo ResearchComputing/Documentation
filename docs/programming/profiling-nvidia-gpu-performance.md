@@ -349,10 +349,10 @@ To actively monitor GPU performance within a job script, you can run `nvidia-smi
 ```
 #!/bin/bash
 #SBATCH --nodes=1
-#SBATCH --ntasks=10
-#SBATCH --gres=gpu:a100_3g.20gb:1
-#SBATCH --partition=aa100 
-#SBATCH --qos=gpu-testing
+#SBATCH --ntasks=4
+#SBATCH --gres=rtx_pro_6000_1g.24gb
+#SBATCH --partition=artxpro6000 
+#SBATCH --qos=gpu-normal
 #SBATCH --time=00:10:00
 
 # Start GPU monitoring in the background
