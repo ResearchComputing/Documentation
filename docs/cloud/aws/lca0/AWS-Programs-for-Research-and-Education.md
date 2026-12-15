@@ -28,3 +28,15 @@ If you are awarded AWS Promotional Credit for no-cost usage of applicable AWS se
 Please make sure to account for the duration of the AWS Promotional Credit in your project timeline.
 
 For more information, please read AWS's [AWS Cloud Credit for Research FAQs](https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/faqs/).
+
+## AWS Skill Builder
+
+[AWS Skill Builder](https://skillbuilder.aws/) is AWS's online learning center. It includes hundreds of free, self-paced digital courses and hands-on labs. These are useful for researchers, students, and staff who are getting started with AWS and want foundational knowledge before they build in an AWS environment. A free Skill Builder account is required. No credit card is needed.
+
+Create an account from [AWS Digital Training](https://aws.amazon.com/training/digital/) or directly at [skillbuilder.aws](https://skillbuilder.aws/). In Skill Builder, filter for **Free** content so you do not enroll in a paid course by mistake.
+
+### Recommended free starting points
+
+- **[AWS Cloud Practitioner Essentials](https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials)** (digital course). It covers cloud concepts, core AWS services, pricing, security, and architecture. This is the best first course if you are new to AWS.
+
+- **[Introduction to AWS Cloud – AWS Builder Labs](https://aws.amazon.com/blogs/training-and-certification/begin-your-aws-journey-with-new-free-aws-builder-labs-learning-plan-on-aws-skill-builder/)**. A free learning plan of 10 hands-on labs, including Amazon VPC, Amazon S3, Amazon EC2, and AWS IAM. 
