@@ -27,9 +27,30 @@ Launch Training {octicon}`rocket`
 
 ::::
 
+::::{grid-item-card} PetaLibrary Basics
+:img-top: ./training_images/PL_Basics.png
+:img-alt: Two researchers collaborate in a detailed cartoon data center featuring a central "PETALIBRARY" server. The high-capacity storage hub is smiling, with its side panel clearly showing "PETABYTES 100+ PB" amid other scientific data icons.
 
-::::{grid-item-card} PetaLibrary Quickstart Training
-:img-top: ./training_images/PL_Quickstart.png
+Unlock the potential of your data with this introductory training on Research Computing's PetaLibrary service, designed to help you understand the basics of PetaLibrary and determine if its the right storage solution to support your research. 
+
+Topics Include:
+ * Choosing the right allocation tier
+ * Deciding on managerial roles 
+ * Controlling data access  
+
++++
+
+```{button-link} https://researchcomputing.github.io/liascript/course/?https://raw.githubusercontent.com/ResearchComputing/PetaLibrary_Training/refs/heads/main/training.md
+:expand:
+:color: secondary
+:outline:
+Launch Training {octicon}`rocket`
+```
+
+::::
+
+::::{grid-item-card} PetaLibrary Onboarding
+:img-top: ./training_images/PL_Onboarding.png
 :img-alt: An illustration of a young 'data owner' learning to manage their new storage allocation alongside an 'IT guide' in a colorful, modern data center. A banner at the top reads ‘Your PetaLibrary Journey Starts Here’.
 
 This interactive guide is designed for new PetaLibrary users and covers everything you need to know to successfully manage and interact with your PetaLibrary storage space.
@@ -42,7 +63,7 @@ Topics include:
 
 +++
 
-```{button-link} https://researchcomputing.github.io/liascript/course/?https://raw.githubusercontent.com/SchneiderCode/PetaLibrary_QuickStart/refs/heads/main/training.md
+```{button-link} https://researchcomputing.github.io/liascript/course/?https://raw.githubusercontent.com/ResearchComputing/PetaLibrary_QuickStart/refs/heads/main/training.md
 :expand:
 :color: secondary
 :outline:
