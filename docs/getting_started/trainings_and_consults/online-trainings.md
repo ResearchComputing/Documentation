@@ -27,6 +27,30 @@ Launch Training {octicon}`rocket`
 
 ::::
 
+
+::::{grid-item-card} PetaLibrary Quickstart Training
+:img-top: ./training_images/PL_Quickstart.png
+:img-alt: An illustration of a young 'data owner' learning to manage their new storage allocation alongside an 'IT guide' in a colorful, modern data center. A banner at the top reads ‘Your PetaLibrary Journey Starts Here’.
+
+This interactive guide is designed for new PetaLibrary users and covers everything you need to know to successfully manage and interact with your PetaLibrary storage space.
+
+Topics include: 
+  * User policies
+  * Comparison of allocation tiers 
+  * Common data operations (e.g. uploading/downloading data)
+  * Managing access and membership to the allocation's data
+
++++
+
+```{button-link} https://researchcomputing.github.io/liascript/course/?https://raw.githubusercontent.com/SchneiderCode/PetaLibrary_QuickStart/refs/heads/main/training.md
+:expand:
+:color: secondary
+:outline:
+Launch Training {octicon}`rocket`
+```
+
+::::
+
 :::::
 
 <!-- Uncomment to re-add training suggestion box
